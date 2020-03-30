@@ -1,5 +1,5 @@
 # Schema
-### `users`
+### `Users`
 
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
