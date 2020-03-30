@@ -25,6 +25,9 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+`has_many :podcasts`
+`has_many :episodes`
+
 ### `Podcasts Table`
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
@@ -33,6 +36,8 @@
 | caster_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null|
+
+`belongs_to :caster`
 
 ### `Episodes Table`
 | Column Name | Data Type | Details |
@@ -43,6 +48,8 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
+`belongs_to :caster`
+
 ### `Playlists Table`
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
@@ -51,6 +58,9 @@
 | user_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
+
+`belongs_to :user`
+`has_many :episodes`
 
 ### `Playlist Episodes Table`
 | Column Name | Data Type | Details |
