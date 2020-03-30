@@ -14,7 +14,9 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-`has_many :playlists`
+```diff
+- has_many :playlists
+```
 
 ### `Casters Table`
 | Column Name | Data Type | Details |
@@ -25,8 +27,10 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-`has_many :podcasts`
-`has_many :episodes`
+```diff
+- has_many :podcasts
+- has_many :episodes
+```
 
 ### `Podcasts Table`
 | Column Name | Data Type | Details |
@@ -37,7 +41,9 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null|
 
-`belongs_to :caster`
+```diff
+- belongs_to :caster
+```
 
 ### `Episodes Table`
 | Column Name | Data Type | Details |
@@ -48,7 +54,9 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-`belongs_to :caster`
+```diff
+- belongs_to :caster
+```
 
 ### `Playlists Table`
 | Column Name | Data Type | Details |
@@ -59,8 +67,10 @@
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
-`belongs_to :user`
-`has_many :episodes`
+```diff
+- belongs_to :user
+- has_many :episodes
+```
 
 ### `Playlist Episodes Table`
 | Column Name | Data Type | Details |
@@ -70,4 +80,3 @@
 | episode_id | integer | not null, foreign_key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
-
