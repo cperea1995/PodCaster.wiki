@@ -5,7 +5,7 @@
 | ----------- | --------- | ------- |
 | id | integer | primary key |
 | name | string | not null |
-| preferred_name | string | 
+| username | string | not null, unique, indexed |
 | email | string | not null, unique, indexed |
 | birth_date | date | not null |
 | gender | string | not null |
