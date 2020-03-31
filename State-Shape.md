@@ -23,27 +23,27 @@
                 preferred_name: 'Gazettech'
             }
         },
-        artists: {
-            35: {
-                id: 35,
-                artist_name: 'Lizzo',
-                albumIds: [683],
-                songIds: [728, 963, 4293]
+        casters: {
+            17: {
+                id: 17,
+                caster_name: 'Joe Rogan'
+                podcastIds: [52, 14, 37]
+                episodeIds: [942, 297, 142]
             },
-            128: {
-                id: 128,
-                artist_name: 'Beyoncé',
-                albumIds: [28, 301],
-                songIds: [249, 68, 18, 26]
+            84: {
+                id: 84,
+                caster_name: 'Joe Budden'
+                podcastIds: [652, 204, 197]
+                episodeIds: [82, 264, 163]
             },
-            96: {
-                id: 96,
-                artist_name: 'Frank Ocean',
-                albumIds: [508],
-                songIds: [533, 2045]
+            115: {
+                id: 115,
+                caster_name: 'NPR'
+                podcastIds: [436, 214, 796]
+                episodeIds: [204, 316, 892]
             }
         },
-        albums: {
+        podcasts: {
             301: {
                 id: 301,
                 album_name: 'Lemonade'
@@ -64,16 +64,9 @@
                 artworkUrl: 'www.lizzobeeating.com/123456',
                 artistId: 35,
                 songIds: [728, 963, 4293],
-            },
-            508: {
-                id: 508,
-                album_name: 'channel ORANGE',
-                artworkUrl: 'outmag.com/8234765',
-                artistId: 96,
-                songIds: [533, 2045]
             }
         },
-        songs: {
+        episodes: {
             728: {
                 id: 728,
                 title: 'Juice',
@@ -125,7 +118,7 @@
                 userId: 4
             }
         },
-        playlistSongs: {
+        playlistEpisodes: {
             1: {
                 id: 1,
                 playlistId: 23,
