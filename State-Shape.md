@@ -107,20 +107,20 @@
             }
         },
         playlistEpisodes: {
-            1: {
-                id: 1,
-                playlistId: 23,
-                episodeId: 249
+            34: {
+                id: 34,
+                playlistId: 67,
+                episodeId: 1447
             },
-            2: {
-                id: 2,
-                playlistId: 23,
-                episodeId: 68
+            87: {
+                id: 87,
+                playlistId: 13,
+                episodeId: 150
             },
-            3: {
-                id: 3,
-                playlistId: 23,
-                episodeId: 18
+            113: {
+                id: 113,
+                playlistId: 25,
+                episodeId: 330
             }
         },
         ui: {
@@ -128,7 +128,7 @@
         },
         errors: {
             login: ["Incorrect username/password combination"],
-            sign_up: ["asdasdasd"]
+            playlistForm: ["Playlist title cannot be left blank"]
         },
         session: {
             currentUserId: 2 
