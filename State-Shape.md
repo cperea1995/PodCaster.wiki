@@ -9,140 +9,118 @@
             },
             2: {
                 id: 4,
-                email: 'nosoja6569@ismailgul.net'
+                email: 'nosoja6569@ismailgul.net',
                 username: 'Extexarc'
             },
             3: {
                 id: 3,
-                email: 'migiy13109@fft-mail.com'
+                email: 'migiy13109@fft-mail.com',
                 preferred_name: 'PositiveChrono'
             },
             4: {
                 id: 4,
-                email: 'cakag60922@itiomail.com'
+                email: 'cakag60922@itiomail.com',
                 preferred_name: 'Gazettech'
             }
         },
         casters: {
             17: {
                 id: 17,
-                caster_name: 'Joe Rogan'
-                podcastIds: [52, 14, 37]
+                caster_name: 'Joe Rogan',
+                podcastIds: [52, 14, 37],
                 episodeIds: [942, 297, 142]
             },
             84: {
                 id: 84,
-                caster_name: 'Joe Budden'
-                podcastIds: [652, 204, 197]
+                caster_name: 'Joe Budden',
+                podcastIds: [652, 204, 197],
                 episodeIds: [82, 264, 163]
             },
             115: {
                 id: 115,
-                caster_name: 'NPR'
-                podcastIds: [436, 214, 796]
+                caster_name: 'NPR',
+                podcastIds: [436, 214, 796],
                 episodeIds: [204, 316, 892]
             }
         },
         podcasts: {
-            301: {
-                id: 301,
-                album_name: 'Lemonade'
-                artworkUrl: 'www.slayallday.com/711',
-                artistId: 128,
-                songIds: [249, 68]
+            254: {
+                id: 254,
+                name: 'The Joe Rogan Experience',
+                artworkUrl: 'www.artwork.com',
+                casterId: 17,
+                episodeIds: [942, 297, 142]
             },
-            28: {
-                id: 28,
-                album_name: 'BDay',
-                artworkUrl: 'www.slayallday.com/09041981',
-                artistId: 128,
-                songIds: [18, 26]
+            347: {
+                id: 347,
+                name: 'The Joe Budden Podcast',
+                artworkUrl: 'www.artwork.com',
+                casterId: 84,
+                episodeIds: [82, 264, 163]
             },
-            683: {
-                id: 683,
-                album_name: 'Cuz I Love You',
-                artworkUrl: 'www.lizzobeeating.com/123456',
-                artistId: 35,
-                songIds: [728, 963, 4293],
+            49: {
+                id: 49,
+                name: 'TED Radio Hour',
+                artworkUrl: 'www.artwork.com',
+                casterId: 115,
+                episodeIds: [204, 316, 892]
             }
         },
         episodes: {
-            728: {
-                id: 728,
-                title: 'Juice',
-                audioUrl: 'www.music.com/974394',
-                albumId: 683,
-                artistId: 35
+            1447: {
+                id: 1447,
+                title: 'Tom Segura',
+                audioUrl: 'www.audio.com',
+                podcastId: 254,
+                casterId: 17
             },
-            249: {
-                id: 249,
-                title: 'Formation',
-                audioUrl: 'www.music.com/974374',
-                albumId: 301,
-                artistId: 128
+            150: {
+                id: 150,
+                title: 'Dry Snitching',
+                audioUrl: 'www.audio.com',
+                podcastId: 347,
+                casterId: 84
             },
-            963: {
-                id: 963,
-                title: 'Tempo',
-                audioUrl: 'www.music.com/294385',
-                albumId: 683,
-                artistId: 35
-            },
-            533: {
-                id: 533,
-                title: 'Thinkin Bout You',
-                audioUrl: 'www.music.com/438734',
-                albumId: 508,
-                artistId: 96
+            330: {
+                id: 330,
+                title: 'Uncharted',
+                audioUrl: 'www.audio.com',
+                podcastId: 49,
+                casterId: 115
             }
         },
         playlists: {
-            23: {
-                id: 23,
-                name: 'This is Beyoncé',
+            67: {
+                id: 67,
+                name: 'Entertainment',
                 userId: 1
             },
-            111: {
-                id: 111,
-                name: 'Gym Joints',
+            13: {
+                id: 13,
+                name: 'Hip Hop News',
                 userId: 2
             },
-            537: {
-                id: 537,
-                name: 'Slow Jamz',
+            25: {
+                id: 25,
+                name: 'TED Talks',
                 userId: 3
-            },
-            823: {
-                id: 823,
-                name: 'Liked Songs',
-                userId: 4
             }
         },
         playlistEpisodes: {
             1: {
                 id: 1,
                 playlistId: 23,
-                songId: 249
+                episodeId: 249
             },
             2: {
                 id: 2,
                 playlistId: 23,
-                songId: 68
+                episodeId: 68
             },
             3: {
                 id: 3,
                 playlistId: 23,
-                songId: 18
-            },
-            4: {
-                id: 4,
-                playlistId: 23,
-                songId: 26
-            },
-            5: {
-                id: 5,
-                playlistId: 111,
-                songId: 533
+                episodeId: 18
             }
         },
         ui: {
