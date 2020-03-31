@@ -26,19 +26,19 @@
         casters: {
             17: {
                 id: 17,
-                caster_name: 'Joe Rogan',
+                name: 'Joe Rogan',
                 podcastIds: [52, 14, 37],
                 episodeIds: [942, 297, 142]
             },
             84: {
                 id: 84,
-                caster_name: 'Joe Budden',
+                name: 'Joe Budden',
                 podcastIds: [652, 204, 197],
                 episodeIds: [82, 264, 163]
             },
             115: {
                 id: 115,
-                caster_name: 'NPR',
+                name: 'NPR',
                 podcastIds: [436, 214, 796],
                 episodeIds: [204, 316, 892]
             }
