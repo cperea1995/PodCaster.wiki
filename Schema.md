@@ -4,7 +4,7 @@
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id | integer | primary key |
-| name | string | not null |
+| username | string | not null |
 | preferred_name | string | 
 | email | string | not null, unique, indexed |
 | birth_date | date | not null |
