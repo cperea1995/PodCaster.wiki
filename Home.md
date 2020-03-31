@@ -3,3 +3,4 @@ PodCaster is a website that allows you to find Podcasts of any topic your heart 
 ### Behind the Scenes
 * [MVP List](https://github.com/cperea1995/PodCaster/wiki/MVP-List)
 * [Schema](https://github.com/cperea1995/PodCaster/wiki/Schema)
+* [State Shape](https://github.com/cperea1995/PodCaster/wiki/State-Shape)
