@@ -16,7 +16,7 @@
 ### `podcasts`
 * `GET /api/podcasts`
 * `GET /api/podcasts/:id`
-# `POST /api/podcasts`
+* `POST /api/podcasts`
 ### `playlists`
 * `GET /api/playlists`
 * `GET /api/playlists/:id`
