@@ -10,3 +10,18 @@
 ### `session`
 * `POST /api/session`
 * `DELETE /api/session`
+### `casters`
+* `GET /api/casters`
+* `GET /api/casters/:id`
+### `podcasts`
+* `GET /api/podcasts`
+* `GET /api/podcasts/:id`
+# `POST /api/podcasts`
+### `playlists`
+* `GET /api/playlists`
+* `GET /api/playlists/:id`
+* `POST /api/playlists`
+### `episodes`
+* `GET /api/episodes`
+* `GET /api/episodes/:id`
+* `POST /api/episodes`
