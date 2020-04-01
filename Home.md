@@ -4,3 +4,4 @@ PodCaster is a website that allows you to find Podcasts of any topic your heart 
 * [MVP List](https://github.com/cperea1995/PodCaster/wiki/MVP-List)
 * [Schema](https://github.com/cperea1995/PodCaster/wiki/Schema)
 * [State Shape](https://github.com/cperea1995/PodCaster/wiki/State-Shape)
+* [Frontend Routes](https://github.com/cperea1995/PodCaster/wiki/Frontend-Routes)
