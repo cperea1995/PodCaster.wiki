@@ -8,6 +8,8 @@ Root
       │    └── Main Content
       └── Media Player
 ```
+----------------
+#### `Routes below will render components in the main content`
 * `/`
 
   * Home
