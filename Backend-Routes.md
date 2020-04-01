@@ -1,1 +1,3 @@
-Hi Again
+## HTML
+* `GET / StaticPagesController#root`
+## API Endpoints
