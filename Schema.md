@@ -5,25 +5,13 @@
 | ----------- | --------- | ------- |
 | id | integer | primary key |
 | name | string | not null |
+| bio | text | |
 | username | string | not null, unique, indexed |
 | email | string | not null, unique, indexed |
 | birth_date | date | not null |
 | gender | string | not null |
 | session_token | string | not null, unique |
 | password_digest | string | not_null |
-| created_at | datetime | not null |
-| updated_at | datetime | not null |
-
-```diff
-- has_many :playlists
-```
-
-### `Casters Table`
-| Column Name | Data Type | Details |
-| ----------- | --------- | ------- |
-| id | integer | primary key |
-| caster_name | string | not null, indexed |
-| bio | text | not null |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
@@ -37,12 +25,12 @@
 | ----------- | --------- | ------- |
 | id | integer | primary key |
 | podcast_name | string | not null, indexed |
-| caster_id | integer | not null, foreign key |
+| user_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null|
 
 ```diff
-- belongs_to :caster
+- belongs_to :user
 ```
 
 ### `Episodes Table`
