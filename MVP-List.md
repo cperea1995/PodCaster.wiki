@@ -6,8 +6,7 @@
 * Store Passwords
 * Restrict Podcast access to logged in users
 ### 3. Podcast/Playlist CRUD: Apr 9-10, 2020 (2 Days)
-* Users can create, view, update and delete Playlists
-* Users can follow a Podcast and add episodes to their libraries through likes 
+* Users can create, view, update and delete Podcasts
 ### 4. Search: Apr 13-14, 2020 (2 Days)
 * Retrieve podcasts, episodes, casters or playlists based on the search query
 * User may search for playlists in their library and search for episodes in said playlist 
