@@ -43,24 +43,25 @@
 | updated_at | datetime | not null |
 
 ```diff
-- belongs_to :caster
+- belongs_to :podcast 
+- belongs_to :user
 ```
 
-### `Playlists Table`
+### `Subscription Table` (Joins Table)
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id | integer | primary key| 
-| playlist_name | string | not null, indexed |
+| podcast_id | integer | not null, indexed |
 | user_id | integer | not null, foreign key |
 | created_at | datetime | not null |
 | updated_at | datetime | not null |
 
 ```diff
 - belongs_to :user
-- has_many :episodes
+- belongs_to :podcast
 ```
 
-### `Playlist Episodes Table`
+### `Playlist Episodes Table` (Bonus)
 | Column Name | Data Type | Details |
 | ----------- | --------- | ------- |
 | id | integer | primary key |
